@@ -17,6 +17,7 @@ app.post('/api/form-post', (request, response) => {
     </table >
     `
     response.send(text)
+    console.log('Received form data: ', request.body)
 })
 app.listen(port, () => {
     console.log('Server listening on port ' + port)
